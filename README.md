@@ -29,6 +29,11 @@ instacart-market-basket-analysis/
 │   │   ├── 03_create_indexes.sql
 │   │   └── 04_verify_schema.sql
 │   ├── 02_data_import_cleaning/
+│   │   ├── 01_import_csv_data.sql
+│   │   ├── 02_row_count_validation.sql
+│   │   ├── 03_null_and_duplicate_checks.sql
+│   │   ├── 04_key_integrity_and_quality_checks.sql
+│   │   └── 05_cleaning_and_qa_views.sql
 │   ├── 03_exploratory_analysis/
 │   ├── 04_customer_analysis/
 │   ├── 05_product_analysis/
@@ -38,7 +43,8 @@ instacart-market-basket-analysis/
 │   ├── 09_market_basket_analysis/
 │   └── 10_business_insights/
 ├── documentation/
-│   └── 10_day_execution_plan.md
+│   ├── 10_day_execution_plan.md
+│   └── day_02_data_quality_report.md
 ├── business_insights/
 └── project_architecture/
     └── database_architecture.md
@@ -51,7 +57,7 @@ instacart-market-basket-analysis/
 | Day | Milestone | Status |
 | :---: | :--- | :--- |
 | **Day 1** | Database Architecture and Setup | Completed |
-| **Day 2** | Data Import and Data Cleaning | Pending |
+| **Day 2** | Data Import and Data Cleaning | Completed |
 | **Day 3** | Exploratory Data Analysis (EDA) | Pending |
 | **Day 4** | Customer Behaviour Analysis | Pending |
 | **Day 5** | Product Performance Analysis | Pending |
