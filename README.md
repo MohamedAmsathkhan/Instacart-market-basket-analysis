@@ -45,6 +45,10 @@ instacart-market-basket-analysis/
 │   │   ├── 03_frequent_customers_profile.sql
 │   │   └── 04_customer_ordering_intervals.sql
 │   ├── 05_product_analysis/
+│   │   ├── 01_top_and_bottom_products.sql
+│   │   ├── 02_department_and_aisle_performance.sql
+│   │   ├── 03_product_popularity_and_pareto.sql
+│   │   └── 04_product_reorders_and_dept_leaders.sql
 │   ├── 06_order_analysis/
 │   ├── 07_reorder_analysis/
 │   ├── 08_advanced_sql/
@@ -54,7 +58,8 @@ instacart-market-basket-analysis/
 │   ├── 10_day_execution_plan.md
 │   ├── day_02_data_quality_report.md
 │   ├── day_03_eda_summary.md
-│   └── day_04_customer_behaviour_report.md
+│   ├── day_04_customer_behaviour_report.md
+│   └── day_05_product_performance_report.md
 ├── business_insights/
 └── project_architecture/
     └── database_architecture.md
@@ -70,7 +75,7 @@ instacart-market-basket-analysis/
 | **Day 2** | Data Import and Data Cleaning | Completed |
 | **Day 3** | Exploratory Data Analysis (EDA) | Completed |
 | **Day 4** | Customer Behaviour Analysis | Completed |
-| **Day 5** | Product Performance Analysis | Pending |
+| **Day 5** | Product Performance Analysis | Completed |
 | **Day 6** | Order Trend Analysis | Pending |
 | **Day 7** | Reorder and Customer Retention Analysis | Pending |
 | **Day 8** | Advanced SQL Analytics | Pending |
